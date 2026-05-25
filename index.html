@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Study Simulation </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!--Loading screen section-->
+<section id="loading" class="screen active">
+<h1 class="loading-title">
+<span class="loading-title-text"> WELCOME TO THE SIMULATION </span>
+</h1>
+<p id="percent"> 0% </p>
+</section>
+
+<!--Choose your character section-->
+<section id="characterSelect" class="screen">
+<h1 class="characterTitle"> CHOOSE YOUR CHARACTER </h1>
+<div class="characterContainer">
+<div class="characterCard" id="char1">
+<img src="Character1.png">
+</div>
+<div class="characterCard" id="char2">
+<img src="Character2.png">
+</div>
+</div>
+</section>
+
+<!--Enter your name section-->
+<section id="nameScreen" class="screen">
+<div class="nameBox">
+<h1> ENTER YOUR NAME </h1>
+<input 
+type="text" 
+id="playerNameInput"
+placeholder="Your name..."
+autocomplete="off"
+/>
+<div class="nameButtons">
+<button id="backBtn"> BACK </button>
+<button id="startBtn"> START </button>
+</div>
+</div>
+</section>
+
+<!--Lets draw section-->
+<section id="drawingGame" class="screen">
+<h1 class="drawing-title"> LETS DRAW </h1>
+<div id="drawingChecklist">
+<h3> DRAWING TASKS </h3>
+<label><input type="checkbox" class="draw-check"> Brain: “404 not found” </label>
+<label><input type="checkbox" class="draw-check"> Me in study mode </label>
+<label><input type="checkbox" class="draw-check"> Me before coffee=NPC </label>
+<label><input type="checkbox" class="draw-check"> Homework chasing me </label>
+<label><input type="checkbox" class="draw-check"> Stress monster </label>
+<label><input type="checkbox" class="draw-check"> Low battery me </label>
+<label><input type="checkbox" class="draw-check"> Doodles in my study notes </label>
+<label><input type="checkbox" class="draw-check"> What im thinking about right now! </label>
+<label><input type="checkbox" class="draw-check"> Students as stationary </label>
+</div>
+<div id="drawingWrapper">
+<canvas id="canvas"></canvas>
+</div>
+<p class="drawing-hint">
+ Step 1:Draw your checklist items.
+ Step 2:Tick them off as you go using any tools you need.
+ Step 3:Use the eraser when needed- but click it again to turn it off before you continue drawing!
+</p>
+<div id="toolPanel">
+<div id="drawingTools">
+<button data-tool="pen"> Pen </button>
+<button data-tool="brush"> Paintbrush </button>
+<button data-tool="highlighter"> Highlighter </button>
+<button id="eraseBtn"> Eraser </button>
+</div>
+
+<div id="colorPalette">
+<div class="color" data-color="#111" style="background:#111"></div>
+<div class="color" data-color="#ff0000" style="background:#ff0000"></div>
+<div class="color" data-color="#ff5500" style="background:#ff5500"></div>
+<div class="color" data-color="#e5ff00" style="background:#e5ff00"></div>
+<div class="color" data-color="#00ff00" style="background:#00ff00"></div>
+<div class="color" data-color="#1e00ff" style="background:#1e00ff"></div>
+<div class="color" data-color="#b700ff" style="background:#b700ff"></div>
+<div class="color" data-color="#ff0090" style="background:#ff0090"></div>
+<div class="color" data-color="#00e1ff" style="background:#00e1ff"></div>
+</div>
+</div>
+
+  <div id="drawingNav">
+    <button id="backDrawing"> BACK </button>
+    <button id="nextDrawing"> NEXT </button>
+  </div>
+
+</section>
+
+<!--Main game (Workspace Layout)-->
+<section id="game" class="screen">
+  <div id="cardContainer"></div>
+
+  <div id="workspaceTitle"> WORKSPACE </div>
+  <div id="layoutTitle"> LAYOUT </div>
+
+  <div id="desk">
+    <img src="OpenNotebook.png" class="desk-item notebook">
+    <img src="Laptop.png" class="desk-item laptop">
+    <img src="StudyNotes.png" class="desk-item studynotes">
+    <img src="StickyNotes.png" class="desk-item stickynotes">
+    <img src="Mouse.png" class="desk-item mouse">
+    <img src="Phone.png" class="desk-item phone">
+    <img src="Tablet.png" class="desk-item tablet">
+    <img src="Coffee.png" class="desk-item coffee">
+    <img src="Earphones.png" class="desk-item earphones">
+    <img src="Envelope.png" class="desk-item envelope">
+    <img src="Highlighter.png" class="desk-item highlighter">
+    <img src="ClosedHighlighter.png" class="desk-item highlighter-closed">
+    <img src="PaperClips.png" class="desk-item paperclips">
+    <img src="Pin.png" class="desk-item pin">
+    <img src="Paintbrush.png" class="desk-item paintbrush">
+    <img src="Carkeys.png" class="desk-item carkeys">
+  </div>
+
+  <button id="workspaceBackBtn"> BACK </button>
+
+</section>
+
+<!--Result screen-->
+<section id="result" class="screen">
+  <!-- JS injects result content here -->
+</section>
+<script src="script.js"></script>
+
+</body>
+</html>
